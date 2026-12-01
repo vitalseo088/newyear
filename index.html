@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Year Reset & Life Planner Bundle</title>
+  <meta name="description" content="Start the new year with clarity, focus and intention. Download your New Year Reset & Life Planning printable bundle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #faf8f4;
+      --text: #292b26;
+      --muted: #6e7168;
+      --primary: #63745d;
+      --primary-dark: #4e6049;
+      --cream: #eeebe3;
+      --white: #fff;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+
+    /* Navigation */
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid #e9e6df;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--primary);
+    }
+
+    .nav-link {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 75px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 15px;
+      border-radius: 30px;
+      background: #e8ede4;
+      color: var(--primary-dark);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: clamp(42px, 5vw, 64px);
+      letter-spacing: -1.5px;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: var(--primary);
+    }
+
+    .hero-text {
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 500px;
+      margin-bottom: 28px;
+    }
+
+    .hero-image {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .hero-image img {
+      height: 500px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 28px;
+      background: var(--primary);
+      color: white;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .small-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+
+    /* Benefits */
+    .benefits {
+      padding: 35px 0;
+      background: var(--white);
+      border-top: 1px solid #eeece6;
+      border-bottom: 1px solid #eeece6;
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .benefit {
+      padding: 15px;
+    }
+
+    .benefit h3 {
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .benefit p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Bundle */
+    .bundle {
+      padding: 90px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 50px;
+    }
+
+    .section-heading h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .bundle-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .bundle-card {
+      background: white;
+      border: 1px solid #ece9e2;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: 0.2s;
+    }
+
+    .bundle-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .bundle-card img {
+      height: 250px;
+    }
+
+    .card-content {
+      padding: 22px;
+    }
+
+    .card-content h3 {
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* About */
+    .about {
+      padding: 80px 0;
+      background: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .about-image img {
+      height: 420px;
+      border-radius: 10px;
+    }
+
+    .about-content h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 25px 0;
+    }
+
+    .check-list li {
+      padding: 8px 0;
+      font-size: 15px;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: 700;
+      margin-right: 12px;
+    }
+
+    /* CTA */
+    .cta {
+      padding: 90px 0;
+      text-align: center;
+    }
+
+    .cta-box {
+      background: var(--primary);
+      padding: 65px 25px;
+      border-radius: 12px;
+      color: white;
+    }
+
+    .cta-box h2 {
+      font-size: 43px;
+      margin-bottom: 18px;
+    }
+
+    .cta-box p {
+      color: #e5e9e1;
+      max-width: 550px;
+      margin: 0 auto 28px;
+    }
+
+    .cta-box .btn {
+      background: white;
+      color: var(--primary-dark);
+    }
+
+    .cta-box .btn:hover {
+      background: #f1f1eb;
+    }
+
+    /* Footer */
+    footer {
+      padding: 28px 0;
+      border-top: 1px solid #e9e6df;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* Responsive */
+    @media (max-width: 800px) {
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 45px 0;
+      }
+
+      .hero-image img {
+        height: 380px;
+      }
+
+      .bundle-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .benefit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-image img {
+        height: 350px;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .bundle-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 43px;
+      }
+
+      .section-heading h2,
+      .about-content h2,
+      .cta-box h2 {
+        font-size: 34px;
+      }
+
+      .hero-image img {
+        height: 300px;
+      }
+
+      .nav-link {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">Reset<span>&</span>Renew</a>
+        <a href="#download" class="nav-link">Get Your Planner Bundle ↓</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <div class="hero-content">
+          <span class="badge">YOUR NEW YEAR STARTS HERE</span>
+
+          <h1>A Fresh Start for a <span>Better You.</span></h1>
+
+          <p class="hero-text">
+            Reset your routines, organize your life, set meaningful goals and
+            create a year that feels intentional. Everything you need to plan
+            your next chapter, all in one printable bundle.
+          </p>
+
+          <a href="#download" class="btn">Download Your Bundle</a>
+
+          <p class="small-note">
+            Printable PDF · Instant Access · Designed for a Fresh Start
+          </p>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1200&q=85"
+            alt="Planner notebook and stationery"
+          >
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="benefits">
+    <div class="container">
+      <div class="benefit-grid">
+
+        <div class="benefit">
+          <h3>Reset Your Life</h3>
+          <p>Reflect, declutter your mind and build a fresh foundation.</p>
+        </div>
+
+        <div class="benefit">
+          <h3>Plan Your Goals</h3>
+          <p>Turn your dreams into achievable plans and daily actions.</p>
+        </div>
+
+        <div class="benefit">
+          <h3>Build Better Habits</h3>
+          <p>Create routines that support the lifestyle you want.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Bundle contents -->
+  <section class="bundle">
+    <div class="container">
+
+      <div class="section-heading">
+        <h2>Everything You Need to Reset</h2>
+        <p>
+          A collection of printable pages to help you reflect, plan,
+          organize and start the new year with intention.
+        </p>
+      </div>
+
+      <div class="bundle-grid">
+
+        <div class="bundle-card">
+          <img
+            src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80"
+            alt="Journal and pen"
+          >
+          <div class="card-content">
+            <h3>Life Reflection</h3>
+            <p>Reflect on the past year, celebrate wins, learn from challenges and decide what you want to leave behind.</p>
+          </div>
+        </div>
+
+        <div class="bundle-card">
+          <img
+            src="https://images.unsplash.com/photo-1490633874781-1c63cc9b4e8f?auto=format&fit=crop&w=900&q=80"
+            alt="Books and writing"
+          >
+          <div class="card-content">
+            <h3>Goal Setting</h3>
+            <p>Define your vision, set yearly goals, create action plans and break big dreams into smaller steps.</p>
+          </div>
+        </div>
+
+        <div class="bundle-card">
+          <img
+            src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=900&q=80"
+            alt="Calendar and planning"
+          >
+          <div class="card-content">
+            <h3>Yearly Planning</h3>
+            <p>Plan important dates, monthly goals, events, priorities and personal milestones.</p>
+          </div>
+        </div>
+
+        <div class="bundle-card">
+          <img
+            src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80"
+            alt="Self care and lifestyle"
+          >
+          <div class="card-content">
+            <h3>Self-Care Reset</h3>
+            <p>Build a self-care routine, prioritize wellness and create more time for yourself.</p>
+          </div>
+        </div>
+
+        <div class="bundle-card">
+          <img
+            src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=900&q=80"
+            alt="Notebook and planner"
+          >
+          <div class="card-content">
+            <h3>Habit Trackers</h3>
+            <p>Track your routines, daily habits, progress, productivity and consistency throughout the year.</p>
+          </div>
+        </div>
+
+        <div class="bundle-card">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+            alt="Organized workspace"
+          >
+          <div class="card-content">
+            <h3>Life Organization</h3>
+            <p>Organize your home, finances, schedule, digital life, responsibilities and priorities.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About the bundle -->
+  <section class="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1200&q=85"
+            alt="Beautiful notebook on a desk"
+          >
+        </div>
+
+        <div class="about-content">
+          <h2>Your Personal New Year Reset</h2>
+
+          <p>
+            You don't need to have everything figured out. You simply need a
+            place to start, a little clarity and a plan that helps you move
+            forward.
+          </p>
+
+          <p>
+            This printable workbook gives you space to think about what matters,
+            organize your life and create realistic goals for the year ahead.
+          </p>
+
+          <ul class="check-list">
+            <li>Printable PDF pages</li>
+            <li>Simple and easy to use</li>
+            <li>Print at home whenever you need</li>
+            <li>Use digitally or on paper</li>
+            <li>Start anytime, at your own pace</li>
+          </ul>
+
+          <a href="#download" class="btn">Get the Complete Bundle</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Download CTA -->
+  <section class="cta" id="download">
+    <div class="container">
+      <div class="cta-box">
+
+        <h2>Make This Year Your Fresh Start</h2>
+
+        <p>
+          Start planning the life you want. Download your New Year Reset
+          & Life Planning Bundle and take your first step today.
+        </p>
+
+        <!-- Replace the link with your actual downloadable bundle URL -->
+        <a href="YOUR-DOWNLOAD-LINK-HERE" class="btn">
+          Download the Bundle
+        </a>
+
+        <p class="small-note" style="color:#e5e9e1; margin-top:20px;">
+          Instant download · Printable PDF
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Reset & Renew. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
